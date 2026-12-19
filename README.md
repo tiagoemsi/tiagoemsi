@@ -30,6 +30,7 @@
 ### ✍️ Meus últimos conteúdos no Blog [programado.dev](https://programado.dev/)
 
 <!-- BLOG-POST-LIST:START -->
+* [2027: o ano em que o dev vira gerente de agentes](https://programado.dev/blog/2027-o-ano-em-que-o-dev-vira-gerente-de-agentes/)
 * [Engenharia Orientada a Produto](https://programado.dev/blog/engenharia-orientada-a-produto/)
 * [O Herói Técnico é o Inimigo da Escala](https://programado.dev/blog/o-heroi-tecnico-e-o-inimigo-da-escala/)
 * [O Paradoxo do Puxadinho de Gambiarra](https://programado.dev/blog/o-paradoxo-do-puxadinho-de-gambiarra/)
