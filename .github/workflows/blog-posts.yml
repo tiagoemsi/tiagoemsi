@@ -1,10 +1,12 @@
 name: Atualizar posts do blog
 
 on:
-  workflow_dispatch: 
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
 
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true 
+permissions:
+  contents: write
 
 jobs:
   update-readme-with-blog:
@@ -12,11 +14,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout do código
-        uses: actions/checkout@v4
-      
+        uses: actions/checkout@v5
+
       - name: Buscar posts e atualizar README
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://programado.dev/rss.xml" 
+          feed_list: "https://programado.dev/rss.xml"
           max_post_count: 20
           template: "$newline* [$title]($url)"
