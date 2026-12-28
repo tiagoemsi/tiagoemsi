@@ -30,6 +30,7 @@
 ### ✍️ Meus últimos conteúdos no Blog [programado.dev](https://programado.dev/)
 
 <!-- BLOG-POST-LIST:START -->
+* [Delegar sem conferir é só cruzar os dedos](https://programado.dev/blog/delegar-sem-conferir-e-so-cruzar-os-dedos/)
 * [2027: o ano em que o dev vira gerente de agentes](https://programado.dev/blog/2027-o-ano-em-que-o-dev-vira-gerente-de-agentes/)
 * [Engenharia Orientada a Produto](https://programado.dev/blog/engenharia-orientada-a-produto/)
 * [O Herói Técnico é o Inimigo da Escala](https://programado.dev/blog/o-heroi-tecnico-e-o-inimigo-da-escala/)
